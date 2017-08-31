@@ -1,0 +1,3 @@
+Antialiasing is the process of removing high frequency components of signals with analog filters before sampling the signal into a digital signal. The high frequency components are often not from the device being sampled and instead come from electrical noise (e.g. high frequency digital clocks). When the signal is sampled, this noise becomes impossible to remove, so filtering must be done using analog antialising filters.
+
+The specifications and implementation for this system are very unclear, so more research must be done as no members on the team have done design for antialiasing filters. Presumably the system will use an RC filter of between 2nd and 5th order.
