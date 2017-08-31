@@ -1,4 +1,6 @@
-The load cell that the structures team has chosen is [[this | https://www.phidgets.com/?tier=3&catid=9&pcid=7&prodid=231]] S load cell from Phidgets. The load cell has a response voltage at full load of ? mv/V (this must be determined once the team receives a testing unit for the load cell, but it is probably about 2 or 3mV/V). Notably the rating for the load cell is much higher than the expected force on it, so the structures team has been contacted about changing this possible issue as the Avionics team did not immediately notice the problem.
+The load cell that the structures team has chosen is [[this | https://www.phidgets.com/?tier=3&catid=9&pcid=7&prodid=231]] S load cell from Phidgets for the axial (main thrust) load cell. The load cell has a response voltage at full load of ? mv/V (this must be determined once the team receives a testing unit for the load cell, but it is probably about 2 or 3mV/V). 
+
+The same load cell was originally chosen for the side load cells as well. Notably the rating for the load cell is much higher than the expected force on the sides, so the structures team has been contacted about changing this possible issue as the Avionics team did not immediately notice the problem. 
 
 The ADC has a 3.3V reference, and the load cell will be driven with a 10V excitation and then shifted down to a common-mode voltage of 1.65V for sampling. This gives a full-excitation load of 1.65V +/- G*10*(?/2 mV). where G is the gain of the load amplifier.
 
