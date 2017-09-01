@@ -1,3 +1,5 @@
 Antialiasing is the process of removing high frequency components of signals with analog filters before sampling the signal into a digital signal. The high frequency components are often not from the device being sampled and instead come from electrical noise (e.g. high frequency digital clocks). When the signal is sampled, this noise becomes impossible to remove, so filtering must be done using analog antialising filters.
 
 The specifications and implementation for this system are very unclear, so more research must be done as no members on the team have done design for antialiasing filters. Presumably the system will use an RC filter of between 2nd and 5th order.
+
+Another important specification is that the load cell signals are currently differential inputs, which require significantly different filter design. The avionics lead is not certain that this will be a simple job, in which case it might be simpler to convert the differential signals into single sided signals referenced to ground.
