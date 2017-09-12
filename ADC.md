@@ -1,5 +1,6 @@
 The sampling system has the following specifications:
 * 2Khz sampling rate for at least 5 inputs. More is preferred.
+* Single side supply required.
 * Support for many single channel inputs for thermocouples.
 * 3.3V logic level (as the raspberry pi has 3.3V logic levels as well).
 * SPI communications preferred.
