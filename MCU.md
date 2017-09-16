@@ -1,0 +1,5 @@
+A Raspberry Pi 2 is going to be used as our MCU for our avionics system: wifi communication, mechanical actuation and data acquisition.  
+
+The wifi communication is going to be done through the router with Ethernet port to our MCU. The mechanical actuation is done by controlling solenoids and relays with GPIO pins from the MCU. The data is acquired with MCU’s SPI communication with the ADCs. Therefore, we need a MCU with multiple GPIO pins, support for SPI communication and Ethernet. Raspberry Pi has a very fast CPU (900MHZ quad-core), spi and Ethernet support, and plenty of GPIOs, so it becomes our choice for the MCU.  
+
+All the codes in Raspberry Pi are going to be written in C and we will thread our code to achieve good performance. Most likely, we will use two threads: one is for the asynchronous wifi communication and the other one is for the major computation cycles (mechanical actuation and data acquisition), so major computation cycles, which is much faster, does not need to wait for the wifi communication.  
