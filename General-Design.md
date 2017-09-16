@@ -11,6 +11,6 @@ Here's a list of the pages from the diagram:
 * [[Load Cell]]
 * [[Thermocouple]]
 * [[Pressure Transducer]]
-* [[Solenoid Valves]]
+* [[Solenoid Valve]]
 * [[Ignition System]]
 * [[Wireless System]]
