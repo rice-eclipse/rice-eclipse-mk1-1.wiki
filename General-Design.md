@@ -9,7 +9,7 @@ Here's a list of the pages from the diagram:
 * [[ADC]]
 * [[Prefiltering]] 
 * [[Load Cell]]
-* [[Thermocouples]]
+* [[Thermocouple]]
 * [[Pressure Transducer]]
 * [[Solenoid Valves]]
 * [[Ignition System]]
