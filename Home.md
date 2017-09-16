@@ -27,4 +27,5 @@ Here's a list of the pages from the diagram:
 * [[Solenoid Valve]]
 * [[Ignition System]]
 * [[Wireless System]]
+
 Each subsystem page also covers its own specifications in greater detail.
