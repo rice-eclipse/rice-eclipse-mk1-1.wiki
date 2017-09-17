@@ -1,1 +1,3 @@
-The pressure transducer measures the pressure of the Mk1.1 fuel chamber to determine how much fuel is in the rocket. It operates on a differential signal does not require gain amplification to operate on the rocket control system's 5V output. It samples at 2kHz, which is helpful for data analysis after tests. The pressure transducer is also implemented in a safety system that closes the main valve in the case of severe under-pressure. 
+The pressure transducer measures the pressure of the Mk1.1 combustion chamber to determine the pressure differential between the combustion chamber and ambient pressure. It operates on a differential signal and does not require gain amplification to operate on the rocket control system's 5V output. It should be sampled at 2kHz, as the pressure transducer does not measure higher frequency signals. 
+
+The pressure transducer is also implemented in a safety system that closes the main valve in the case of severe under-pressure. 
