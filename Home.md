@@ -9,7 +9,7 @@ The avionics system must accomplish the following tasks:
   * Two or more Ball Valves controlled by [[solenoids | Solenoid Valve]].
 * Data Acquisition from various sensors.
   * Four [[load cells | Load Cell] (2kHz) 
-  * One pressure transducer [[Pressure Transducer]](2kHz)
+  * One [[Pressure Transducer]](2kHz)
   * Several [[thermocouples | Thermocouple]] (50Hz)
 
 ## Design
