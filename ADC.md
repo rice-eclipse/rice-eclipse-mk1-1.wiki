@@ -4,7 +4,7 @@ The sampling system has the following specifications:
 * Support for many single channel inputs for thermocouples.
 * 3.3V logic level (as the raspberry pi has 3.3V logic levels as well).
 * SPI communications preferred.
-* Dual and single channel inputs.
+* Differential and single channel inputs.
 * At least 10 bit, but 12 bit is preferred.
 * Unsure about noise and non-linearity specifications.
 
