@@ -1,4 +1,4 @@
-The Raspberry Pi 2 controls the rocket, acting as the main control unit (MCU). It servers the three functions of controlling actuators, reading sensors and managing data acquisition.
+The Raspberry Pi 2 controls the rocket, acting as the main control unit (MCU). It serves the three functions of controlling actuators, reading sensors and managing data acquisition.
 
 The wifi communication is going to be done through the router with Ethernet port to our MCU. The mechanical actuation is done by controlling solenoids and relays with GPIO pins from the MCU. The data is acquired with MCU’s SPI communication with the ADCs. Therefore, we need a MCU with multiple GPIO pins, support for SPI communication and Ethernet. Raspberry Pi has a very fast CPU (900MHZ quad-core), spi and Ethernet support, and plenty of GPIOs, so it is a good choice for the MCU.  
 
